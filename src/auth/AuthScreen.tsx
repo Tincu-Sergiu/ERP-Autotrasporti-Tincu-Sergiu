@@ -97,7 +97,7 @@ export function AuthScreen({
 
   const titles: Record<Mode, [string, string]> = {
     login: ["Bine ai revenit", "Intră în panoul de comandă al flotei."],
-    signup: ["Activează contul", "Doar adresele autorizate de CEO pot crea un cont."],
+    signup: ["Creează un cont", "Înregistrează-te folosind adresa ta de email."],
     forgot: ["Resetare parolă", "Îți trimitem un link pe email."],
     reset: ["Parolă nouă", "Alege o parolă nouă pentru contul tău."],
     invite: ["Acceptă invitația", "Setează parola și intră în aplicație."],
@@ -184,7 +184,7 @@ export function AuthScreen({
             {mode === "login" && (
               <>
                 <button type="button" className="link" onClick={() => go("forgot")}>Ai uitat parola?</button>
-                <button type="button" className="link" onClick={() => go("signup")}>Prima dată aici? Activează contul</button>
+                <button type="button" className="link" onClick={() => go("signup")}>Prima dată aici? Creează un cont</button>
               </>
             )}
             {(mode === "signup" || mode === "forgot") && (
